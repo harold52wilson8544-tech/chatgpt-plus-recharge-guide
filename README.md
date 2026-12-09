@@ -9,6 +9,7 @@
 - **想压低月费、对比 3/4/5 人拼车与 Codex 单双端规则**：[ChatGPT Plus 拼车方案对照（38 / 48 / 68 元）](./docs/chatgpt-plus-pinche-compare.md) → [银河拼车方案页](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github)
 - **分不清 Plus 订阅、Pro 还是 OpenAI API 429 余额**：[GPT 订阅与 OpenAI API 账单核对指南](./docs/chatgpt-billing-check.md)
 - **扣款后仍显示 Free 或 Codex 弹手机验证报错**：[Free 状态与 Codex 手机验证排查清单](./docs/chatgpt-codex-phone-and-free-fix.md) → [银河快充全部 AI 商品目录](https://galaxyrecharge.top/products?ref=github)
+- 🔎 **正在对比「GPT共享账号 / ChatGPT Pro 拼车」与个人原号直充**：[GPT 共享账号、ChatGPT Pro 拼车与原号充值全景对照（2026-12-10 更新）](./docs/gpt-gongxiang-and-pro-pinche-guide.md) → [银河拼车方案页](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github) / [银河快充 Plus 页](https://galaxyrecharge.top/products/chatgptplus?ref=github)
 
 ---
 
