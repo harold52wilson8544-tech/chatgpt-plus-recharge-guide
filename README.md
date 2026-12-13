@@ -1,6 +1,6 @@
 # 2026年12月 ChatGPT Plus 原号充值、Pro 5x/20x 与拼车合租实操指南
 
-> 银河快充、银河拼车运营团队整理。我们运营第三方服务，与 OpenAI 无隶属或授权关系。文内价格与商品规则均核对于 **2026 年 12 月 1 日**，实际交付请以商品页与结算页实时展示为准。
+> 银河快充、银河拼车运营团队整理。我们运营第三方服务，与 OpenAI 无隶属或授权关系。文内价格与商品规则均核对于 **2026 年 12 月 14 日**，实际交付请以商品页与结算页实时展示为准。
 
 ## 2026 年 12 月专题导航（按你的实际需求直接进入）
 
@@ -9,16 +9,18 @@
 - **想压低月费、对比 3/4/5 人拼车与 Codex 单双端规则**：[ChatGPT Plus 拼车方案对照（38 / 48 / 68 元）](./docs/chatgpt-plus-pinche-compare.md) → [银河拼车方案页](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github)
 - **分不清 Plus 订阅、Pro 还是 OpenAI API 429 余额**：[GPT 订阅与 OpenAI API 账单核对指南](./docs/chatgpt-billing-check.md)
 - **扣款后仍显示 Free 或 Codex 弹手机验证报错**：[Free 状态与 Codex 手机验证排查清单](./docs/chatgpt-codex-phone-and-free-fix.md) → [银河快充全部 AI 商品目录](https://galaxyrecharge.top/products?ref=github)
-- 🔎 **正在对比「GPT共享账号 / ChatGPT Pro 拼车」与个人原号直充**：[GPT 共享账号、ChatGPT Pro 拼车与原号充值全景对照（2026-12-10 更新）](./docs/gpt-gongxiang-and-pro-pinche-guide.md) → [银河拼车方案页](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github) / [银河快充 Plus 页](https://galaxyrecharge.top/products/chatgptplus?ref=github)
+- **正在对比「GPT共享账号 / ChatGPT Pro 拼车」与个人原号直充**：[GPT 共享账号、ChatGPT Pro 拼车与原号充值全景对照](./docs/gpt-gongxiang-and-pro-pinche-guide.md) → [银河拼车方案页](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github) / [银河快充 Plus 页](https://galaxyrecharge.top/products/chatgptplus?ref=github)
+- **横向对比海外拼车（GamsGo / GoingBus / 官方 Go）与国内平台**：[2026 ChatGPT Plus 拼车与代充平台横评（含 GamsGo 替代分析，2026-12-14 新增）](./docs/chatgpt-pinche-alternatives-and-compare.md)
+- **下单前核对「靠谱吗 / 封号怎么赔 / 聊天记录边界」**：[银河拼车 & 银河快充靠谱吗？账号边界与售后赔付公开档案（2026-12-14 新增）](./docs/galaxyshare-galaxyrecharge-review-and-aftersales.md)
 
 ---
 
-## 一张表看懂 6 种主流方案（核对于 2026-12-01）
+## 一张表看懂 6 种主流方案（核对于 2026-12-14）
 
 | 方案类型 | 参考月费 | 账号归属与记录 | GPT / Codex 与设备权限 | 典型适用人群 |
 | --- | --- | --- | --- | --- |
 | **官方个人 Plus** | 20 美元/月 | 自己的个人账号 | 独享 Plus 权益 | 已有支持海外扣款的合规外币卡或外区商店支付 |
-| **[原号免密自助充值（银河快充）](https://galaxyrecharge.top/products/chatgptplus?ref=github)** | **168 元/月** | **充到自己的原号**，历史对话全保留 | 独享 Plus 权益，本人浏览器卡密自助激活免密码 | 想保留旧聊天、不想折腾外币卡、需支付宝付款 |
+| **[原号免密自助充值（银河快充）](https://galaxyrecharge.top/products/chatgptplus?ref=github)** | **168 元/月**（另有 188 元质保成品号档） | **充到自己的原号**，历史对话全保留 | 独享 Plus 权益，本人浏览器卡密自助激活免密码 | 想保留旧聊天、不想折腾外币卡、需支付宝付款 |
 | **[5 人拼车基础版（银河拼车）](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github)** | **38 元/月** | 5 人共享账号 | GPT 与 Codex 单端二选一，限单台设备 | 预算有限、读研写论文、轻中度单端使用 |
 | **[4 人拼车进阶版（银河拼车）](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github)** | **48 元/月** | 4 人共享账号 | GPT + Codex 双端可登，限单台设备 | 同一台主力电脑既用网页 GPT 又开 Codex |
 | **[3 人拼车尊享版（银河拼车）](https://galaxyshare.top/chatgpt-plus-gongxiang?ref=github)** | **68 元/月** | 3 人共享账号 | GPT + Codex 双端可登，支持多台设备 | 电脑 + 手机多设备切换，希望同车人更少 |
